@@ -5,6 +5,8 @@ import tensorflow as tf
 
 from flask import Flask, request, render_template
 from transformers import (
+import utils.transport
+import utils.session
     DistilBertTokenizer, TFDistilBertForSequenceClassification,
     XLNetTokenizer, TFXLNetForSequenceClassification,
     RobertaTokenizer, TFRobertaForSequenceClassification,
